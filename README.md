@@ -59,6 +59,14 @@ Serve a Folder via HTTP
     python -m SimpleHTTPServer 8080
     # or
     python3 -m http.server 8080
+
+Copy a folder to a server
+
+    scp -r source user@target:dest 
+
+Copy a file to a server
+
+    scp /path/to/local/file remote_user@remote_host:/path/to/remote/file
     
 ## Text in files
     
