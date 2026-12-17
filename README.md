@@ -53,6 +53,10 @@ Compress a folder with tar and extract it
 
     tar czf compressed.tar.gz a/folder/
     tar xvf compressed.tar.gz
+
+Compress a folder to a password-protected zip
+
+    zip -er compressed.zip a/folder
     
 Serve a Folder via HTTP
 
